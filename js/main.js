@@ -1,35 +1,63 @@
 
+function saludar(nombre) {
+  alert("Hola " + nombre + ", este es mi trabajo numero 3");
+}
 
-// CONTADOR DE PUNTOS
+saludar("Profe");
 
 
-// Simulador: marcador de equipos
-let equipo1 = 0;
-let equipo2 = 0;
+function pregunta(nombre) {
+  alert("Hola, " + nombre + "! Bienvenido.");
+}
 
-// BUCLE: se repite hasta que un equipo llegue a 3
-while (equipo1 < 3 && equipo2 < 3) {
-  const equipoganador = prompt(
-    "Ingrese el equipo que anoto un punto (equipo1 o equipo2):"
-  );
+let nombreIngresado = prompt("Cual es tu nombre?");
 
-  // CONDICIONAL dentro del bucle
-  if (equipoganador === "equipo1") {
-    equipo1++;
-    console.log("✅ Equipo 1 anota un punto");
-  } else if (equipoganador === "equipo2") {
-    equipo2++;
-    console.log("✅ Equipo 2 anota un punto");
+pregunta(nombreIngresado);
+
+
+function invitacion(trabajo) {
+  alert("Te invito a ver mi " + trabajo);
+}
+
+invitacion("trabajo numero 3");
+
+
+function triplicar(numero) {
+  return numero * 3;
+}
+
+let numeroIngresado = Number(prompt("Ingrese un numero para triplicarlo:"));
+
+let miResultado;
+
+if (isNaN(numeroIngresado)) {
+  alert("Por favor, ingresá un número válido");
+} else {
+  miResultado = triplicar(numeroIngresado);
+
+  alert("El resultado es: " + miResultado);
+
+  console.log("El resultado de triplicar es: " + miResultado);
+
+  if (miResultado > 10) {
+    alert("El resultado es mayor que 10");
   } else {
-    console.log("Opción incorrecta. Intente nuevamente.");
+    alert("El resultado es menor o igual a 10");
   }
 }
 
-// Resultado final
-if (equipo1 > equipo2) {
-  console.log("Equipo 1 es el ganador!");
-} else if (equipo2 > equipo1) {
-  console.log("Equipo 2 es el ganador!");
-}
 
-  
+const multiplicar = (a, b) => a * b;
+
+let resultadoMultiplicacion = multiplicar(5, 3);
+
+alert("El resultado de multiplicar 5 por 3 es: " + resultadoMultiplicacion);
+
+console.log("Resultado de la multiplicacion: " + resultadoMultiplicacion);
+
+
+console.log("Tabla del 3");
+
+for (let i = 1; i <= 10; i++) {
+  console.log("3 x " + i + " = " + (3 * i));
+}
