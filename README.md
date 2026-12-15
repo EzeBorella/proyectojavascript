@@ -1,36 +1,47 @@
-﻿# proyectojavascript
+﻿🛒 Simulador de Control de Stock - Supermercado
+📌 Descripción del proyecto
 
-🏆 Contador de puntos
-Descripción del proyecto
+Este proyecto consiste en un simulador de control de stock de un supermercado desarrollado con JavaScript.
 
-Este proyecto consiste en un simulador de marcador entre dos equipos. Permite registrar los puntos obtenidos por cada equipo hasta que uno de ellos alcance los 3 puntos y se determine el ganador.
+El objetivo es administrar una lista de productos mediante diferentes métodos de manipulación de arrays, búsqueda, validación y recorrido de elementos.
 
+El ejercicio permite poner en práctica los conceptos aprendidos en JavaScript durante el módulo.
+
+🚀 Funcionalidades
+Creación de productos: se inicializa un array con una lista de productos.
+Agregar productos: se utiliza push() para agregar un producto al final y unshift() para agregarlo al principio.
+Eliminar productos: se utiliza pop() para eliminar el último producto y mostrar cuál fue eliminado.
+Buscar productos: mediante prompt() el usuario ingresa un producto para verificar si existe en el stock.
+Validar existencia: se utiliza includes() para comprobar si el producto está disponible.
+Obtener posición: se utiliza indexOf() para conocer la posición del producto dentro del array.
+Actualizar productos: se utiliza splice() para reemplazar un producto en un índice específico.
+Listar stock: se implementa una función con for...of para recorrer y mostrar todos los productos.
 🛠️ Tecnologías utilizadas
 HTML5
 JavaScript
+Git
+GitHub
+Visual Studio Code
 📂 Estructura del proyecto
-index.html: estructura principal del proyecto.
-main.js: contiene la lógica del contador de puntos.
-README.md: documentación del proyecto.
-⚙️ Funcionamiento
+text
+simulador-supermercado/
+│
+├── index.html
+├── main.js
+└── README.md
 
-El programa utiliza:
 
-Variables let y const para almacenar los datos.
-Un bucle while para repetir el ingreso de puntos.
-Condicionales if y else if para identificar qué equipo anota.
-prompt() para solicitar al usuario el equipo que obtuvo un punto.
-console.log() para mostrar el marcador y el resultado final.
-🎯 Objetivo
+Abrir el archivo index.html en el navegador.
+📚 Conceptos de JavaScript aplicados
 
-Practicar los conceptos básicos de JavaScript mediante el uso de variables, estructuras condicionales y estructuras repetitivas.
+Durante el desarrollo se utilizaron los siguientes conceptos:
 
-▶️ Cómo ejecutar el proyecto
-Descargar o clonar el repositorio.
-Abrir el archivo index.html con Google Chrome.
-Ingresar equipo1 o equipo2 en cada ventana.
-Abrir la consola del navegador con F12 para visualizar el marcador.
-El juego finaliza cuando uno de los equipos llega a 3 puntos.
-👨‍💻 Autor
-
-Proyecto realizado como parte de una práctica de JavaScript correspondiente a la pre-entrega.
+Declaración de variables con const.
+Arrays y almacenamiento de datos.
+Métodos de arrays: push(), unshift(), pop(), includes(), indexOf() y splice().
+Estructuras condicionales: if y else.
+Entrada de datos mediante prompt().
+Salida de información mediante console.log().
+Funciones y parámetros.
+Ciclos iterativos mediante for...of.
+Propiedad length.
