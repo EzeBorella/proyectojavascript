@@ -61,3 +61,40 @@ console.log("Tabla del 3");
 for (let i = 1; i <= 10; i++) {
   console.log("3 x " + i + " = " + (3 * i));
 }
+
+// Simulador: control de stock de una tienda
+// El array es el DATO sobre el que operan los ciclos y funciones que ya tenías.
+
+// 1) La colección, con nombre semántico de TU proyecto
+const listaSupermercado = ["Queso", "Leche", "Pan", "Huevos", "Manteca"];
+
+// 2) Manipulación de extremos
+listaSupermercado.push("Carne");     // entra al final
+listaSupermercado.unshift("Frutas");   // entra al principio: es prioridad
+
+const agotado = listaSupermercado.pop(); // sale el último y lo guardamos
+console.log(`Se ha eliminado el elemento: ${agotado}`);
+
+// 3) Búsqueda y validación
+const buscado = prompt("¿Qué producto querés buscar?");
+
+if (listaSupermercado.includes(buscado)) {
+  const posicion = listaSupermercado.indexOf(buscado);
+  console.log(`✅ "${buscado}" está en stock, en la posición ${posicion}`);
+} else {
+  console.log(`❌ "${buscado}" no está en stock`);
+}
+
+// 4) Actualización por índice con splice
+listaSupermercado.splice(2, 1, "Yerba"); // reemplaza el ítem del índice 2
+
+// 5) Reporte iterativo: la función que recorre y muestra
+function listarSupermercado(lista) {
+  console.log("--- Stock actual ---");
+  for (const producto of lista) {
+    console.log(`Producto: ${producto}`);
+  }
+  console.log(`Total: ${lista.length} productos`);
+}
+
+listarSupermercado(listaSupermercado);
